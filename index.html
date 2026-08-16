@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Code Escape — Think. Code. Escape.</title>
+<meta name="description" content="An interactive coding escape room game for students. Solve programming, logic, and computer-science challenges to escape the lab." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<noscript>
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem;text-align:center;font-family:sans-serif;background:#070a12;color:#eaf2ff;">
+    <div>
+      <h1 style="font-size:1.4rem;margin-bottom:.6rem;">JavaScript required</h1>
+      <p style="color:#aebcd9;max-width:420px;">Code Escape is an interactive game and needs JavaScript enabled to run. Please enable it in your browser settings and reload this page.</p>
+    </div>
+  </div>
+</noscript>
+
+<canvas id="bg-canvas"></canvas>
+
+<div id="app" role="application" aria-label="Code Escape game">
+  <!-- Static placeholder shown only if the game script fails to load
+       (e.g. ES modules blocked on a direct file:// open in some browsers).
+       main.js replaces this immediately once it runs. -->
+  <div id="load-fallback" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem;text-align:center;font-family:sans-serif;color:#eaf2ff;">
+    <div>
+      <h1 style="font-size:1.4rem;margin-bottom:.6rem;">Loading Code Escape…</h1>
+      <p style="color:#aebcd9;max-width:440px;margin:0 auto;">
+        If this message doesn't disappear in a few seconds, your browser may be
+        blocking local ES modules. Try serving the folder instead of opening the
+        file directly — for example <code>npx serve .</code> or
+        <code>python3 -m http.server</code> from inside the project folder, then
+        open the printed localhost address.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Toast / notification layer -->
+<div id="toast-layer" aria-live="polite"></div>
+
+<!-- Audio (synthesized via WebAudio, no external files needed) -->
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
