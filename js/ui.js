@@ -155,7 +155,7 @@ function renderLanding(){
       <div>© 2026 Nandita Ghosh. All Rights Reserved.</div>
       <div class="links">
         <a href="https://github.com/nanditaghosh01" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/nandita-ghosh-828a96327/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/nanditaghosh29/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </footer>
   </div>`;

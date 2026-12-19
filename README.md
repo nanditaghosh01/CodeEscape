@@ -147,6 +147,6 @@ No install, no server required:
 
 **Nandita Ghosh**
 GitHub: [github.com/nanditaghosh01](https://github.com/nanditaghosh01)
-LinkedIn: [linkedin.com/in/nandita-ghosh-828a96327](https://www.linkedin.com/in/nandita-ghosh-828a96327/)
+LinkedIn: [linkedin.com/in/nanditaghosh29](https://www.linkedin.com/in/nanditaghosh29/)
 
 **© 2026 Nandita Ghosh. All Rights Reserved.**
